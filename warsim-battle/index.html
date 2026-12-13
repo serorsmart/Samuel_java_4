@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dragon Kingdom: Battle of the Realms</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="rules.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="sigil" aria-hidden="true">♜</span>
+      <h1>Dragon Kingdom</h1>
+      <p>Battle of the Realms</p>
+      <button type="button" id="music" aria-pressed="false">Music: off</button>
+    </header>
+    <form id="setup" class="panel">
+      <h2>Choose your champion</h2>
+      <div id="choices"></div>
+      <button type="submit" class="primary">Enter the arena</button>
+    </form>
+    <section id="arena" hidden>
+      <div class="battlefield" aria-hidden="true"><span>🐉</span><span>⚔</span><span>🐲</span></div>
+      <h2 id="round" tabindex="-1">Round 1</h2>
+      <div id="fighters"></div>
+      <div id="attacks" aria-label="Attacks">
+        <h3 class="attack-heading">Choose your attack</h3>
+        <button type="button" data-shot="1">Spark · accurate</button>
+        <button type="button" data-shot="2">Surge · +15 damage</button>
+        <button type="button" data-shot="3">Ancient Fury · +30 damage</button>
+      </div>
+      <p id="result" role="status"></p>
+      <button type="button" class="primary" id="replay" hidden>Play Again</button>
+      <section class="panel journal">
+        <h3>Battle journal</h3>
+        <ol id="journal" role="log" aria-live="polite"></ol>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

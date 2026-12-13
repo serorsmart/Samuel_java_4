@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  font: 100%/1.55 system-ui, sans-serif;
+  color: #f3e6d6;
+  background: #120f17;
+  --gold: #ffd28c;
+  --border: #765444;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: radial-gradient(ellipse at top, #482638, transparent 45rem); }
+main { width: min(66rem, 100% - 2rem); margin: auto; padding: 2rem 0 4rem; }
+header { text-align: center; padding: 1rem 0 2rem; }
+.sigil { color: var(--gold); font-size: 2rem; }
+h1, h2, h3, p { margin: 0 0 .65rem; }
+h1 { font: 700 clamp(2.5rem, 8vw, 5rem)/1 Georgia, serif; color: var(--gold); }
+header p { margin: .7rem 0 1.2rem; }
+.panel, .fighter { padding: 1.25rem; background: #241c28; border: 1px solid var(--border); border-radius: 1rem; }
+#choices, #fighters, #attacks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .85rem; margin: 1rem 0; }
+label { display: grid; gap: .35rem; }
+button, select { font: inherit; color: inherit; background: #352937; border: 1px solid var(--border); border-radius: .55rem; padding: .65rem .85rem; }
+button { cursor: pointer; }
+button:hover { border-color: var(--gold); }
+:focus-visible { outline: 3px solid #ffc873; outline-offset: 3px; }
+.primary { color: #24161a; background: var(--gold); font-weight: 750; }
+.battlefield { display: flex; align-items: center; justify-content: space-around; margin-bottom: 1rem; min-height: 9rem; font-size: clamp(2rem, 10vw, 5rem); background: linear-gradient(145deg,#5a2e38,#201d35 65%,#254450); border: 1px solid var(--border); border-radius: 1rem; }
+progress { display: block; width: 100%; accent-color: #f1ad73; }
+.journal { margin-top: 1rem; }
+.journal ol { margin-bottom: 0; padding-left: 1.4rem; }
+.journal li + li { margin-top: .4rem; }
+#result { font-weight: 750; color: var(--gold); }
+.attack-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+}
